@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tyssmanteza-web.github.io/mtz-global/sitemap.xml
