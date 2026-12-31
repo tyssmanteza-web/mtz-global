@@ -85,18 +85,24 @@ if (contactForm) {
     if (!data.get('consent')) return;
 
     const reference = makeOrderReference();
+    const lang = document.documentElement.lang || 'fr';
+    const labels = lang === 'ar'
+      ? ['مرحباً MTZ GLOBAL CROWN.','رقم الطلب: ','الاسم: ','البريد الإلكتروني: ','المنتج / الخدمة: ','طريقة الدفع المفضلة: ','الرسالة: ','يرجى تأكيد التوفر والمدة وخطوات الدفع.']
+      : lang === 'en'
+        ? ['Hello MTZ GLOBAL CROWN.','Enquiry reference: ','Name: ','Email: ','Product / service: ','Preferred payment: ','Message: ','Please confirm availability, timing and payment steps.']
+        : ['Bonjour MTZ GLOBAL CROWN.','Référence de demande : ','Nom : ','E-mail : ','Produit / service : ','Paiement souhaité : ','Message : ','Merci de confirmer la disponibilité, le délai et les étapes de paiement.'];
     const details = [
-      'Bonjour MTZ GLOBAL CROWN.',
-      'Référence de demande : ' + reference,
-      'Nom : ' + data.get('name'),
-      'E-mail : ' + data.get('email'),
-      'Produit / service : ' + data.get('service'),
-      'Paiement souhaité : ' + data.get('payment'),
-      'Message : ' + data.get('message'),
-      'Merci de me confirmer la disponibilité, le délai et les étapes de paiement.'
-    ].join('\n');
+      labels[0],
+      labels[1] + reference,
+      labels[2] + data.get('name'),
+      labels[3] + data.get('email'),
+      labels[4] + data.get('service'),
+      labels[5] + data.get('payment'),
+      labels[6] + data.get('message'),
+      labels[7]
+    ].join('\\n');
 
-    const mailSubject = encodeURIComponent('Demande ' + reference + ' — MTZ GLOBAL CROWN');
+    const mailSubject = encodeURIComponent((lang === 'ar' ? 'طلب ' : lang === 'en' ? 'Enquiry ' : 'Demande ') + reference + ' — MTZ GLOBAL CROWN');
     const mailBody = encodeURIComponent(details);
     const mailto = 'mailto:' + emailAddress + '?subject=' + mailSubject + '&body=' + mailBody;
     const fallback = document.getElementById('emailFallback');
