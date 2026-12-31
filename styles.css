@@ -61,3 +61,25 @@ input:focus,select:focus,textarea:focus{border-color:#73b5ff}
 .closing{background:radial-gradient(ellipse at center,#142b49,#071426 72%)}
 footer{background:#061122;border-color:#263c58}
 @media(max-width:760px){.topbar{background:#071426f8}.nav-cta{padding:8px 10px}}
+
+
+/* Arabic / RTL layout and tri-language selector */
+[dir="rtl"]{direction:rtl;text-align:right;font-family:Tahoma,Arial,sans-serif}
+[dir="rtl"] .topbar{direction:rtl}
+[dir="rtl"] .topbar nav{direction:rtl}
+[dir="rtl"] .header-actions{direction:ltr}
+[dir="rtl"] .hero,[dir="rtl"] .payment-section,[dir="rtl"] .contact{direction:rtl}
+[dir="rtl"] .hero-proof{align-items:flex-start}
+[dir="rtl"] .page-breadcrumb{direction:rtl}
+[dir="rtl"] .simple-list{padding-right:22px;padding-left:0}
+[dir="rtl"] .payment-warning{border-left:0;border-right:2px solid #e15a66}
+[dir="rtl"] .content-panel,[dir="rtl"] .product-card,[dir="rtl"] .service{text-align:right}
+[dir="rtl"] .form-row{direction:rtl}
+[dir="rtl"] .share-grid>a,[dir="rtl"] .share-grid>button{text-align:right}
+[dir="rtl"] footer{direction:rtl}
+[dir="rtl"] .page-cta{direction:rtl}
+.order-form{display:grid;gap:13px;margin-top:18px}
+.order-form label{display:grid;gap:7px}
+.order-form input,.order-form select,.order-form textarea{font:14px Arial,sans-serif}
+.language-switch{white-space:nowrap}
+@media(max-width:760px){[dir="rtl"] .topbar{direction:rtl}.header-actions{flex-wrap:wrap}}
