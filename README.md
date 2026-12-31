@@ -1,29 +1,37 @@
-# MTZ GLOBAL — site commercial
+# MTZ GLOBAL CROWN — site commercial
 
-Site statique français, responsive, hébergé avec GitHub Pages.
+Site vitrine français responsive, hébergé avec GitHub Pages.
 
-## Site en ligne
+## Site
 https://tyssmanteza-web.github.io/mtz-global/
 
-## Fichiers
-- `index.html` : contenu, sections commerciales, formulaire et métadonnées SEO.
+## Identité et contenus
+- Marque affichée : MTZ GLOBAL CROWN.
+- `index.html` : sections services, offres, boutique, réseaux, paiement et contact.
 - `styles.css` : identité visuelle responsive.
-- `script.js` : formulaire e-mail et liens WhatsApp.
-- `PLAN-COMMERCIAL.md` : plan de développement, canaux et objectifs.
-- `robots.txt` et `sitemap.xml` : bases d'indexation.
+- `script.js` : formulaire e-mail et WhatsApp temporaire.
+- `PLAN-COMMERCIAL.md` : stratégie et objectifs.
+- `RESEAUX-SOCIAUX-CROWN.md` : bios, publications de lancement et checklist.
+- `OFFRES-CROWN.md` : tarifs de départ et conditions.
 
-## Configuration à valider
-- E-mail de contact : tyssmanteza@gmail.com.
-- WhatsApp : numéro temporaire configuré dans `script.js` ; le propriétaire doit confirmer qu'il est bien professionnel et joignable.
-- PayPal.Me : https://paypal.me/OtisMtz. Le lien a été ajouté au site ; le propriétaire doit effectuer un test avec un petit montant ou vérifier depuis son compte que le lien reçoit bien les paiements avant toute campagne.
-- Cash Plus / Damane Cash : instructions à transmettre au client en privé après confirmation. Aucun paiement automatique n'est connecté.
-- Cartes bancaires : nécessitent un compte marchand et une intégration officielle du prestataire choisi.
+## Offres affichées
+- Audit express de présence digitale : 49 € sur commande, rapport personnalisé livré manuellement par e-mail après confirmation.
+- Kit Commercial Express : 29 €, en préparation ; aucun paiement ne doit être demandé avant que le PDF final soit disponible.
+- Calendrier Social 30 jours : 19 €, en préparation ; aucun paiement ne doit être demandé avant que le fichier final soit disponible.
 
-## Limites techniques actuelles
-Le formulaire ouvre le logiciel e-mail du visiteur : il ne stocke pas les demandes sur un serveur. Pour gérer des commandes, paiements, stocks, livraisons, remboursements et factures automatiquement, il faudra connecter un backend ou une plateforme e-commerce et configurer un compte marchand. Les catégories de produits présentées sont des demandes de sourcing, pas un stock réel.
+## Paiements
+- PayPal.Me : https://paypal.me/OtisMtz. Le lien général est présent dans la section paiement ; le vendeur doit vérifier le compte et confirmer chaque montant avant de demander un règlement.
+- Cash Plus / Damane Cash : instructions privées après validation.
+- Carte bancaire : nécessite un compte marchand et une intégration officielle.
+- Pas de panier, de commande automatisée, de webhook, de stockage de commandes ni de livraison instantanée.
 
-## Réseaux sociaux\nLes canaux prévus sont Facebook, Instagram, TikTok et LinkedIn. Les profils ne sont pas créés ni reliés automatiquement par le site. Connecter les comptes professionnels à un outil de gestion sociale, puis vérifier chaque publication et les droits d'administration. Ne pas publier de contenu ni lancer de publicité sans validation du propriétaire.\n\n## Publication
-GitHub Pages publie la branche principale. Après un commit, le déploiement peut prendre quelques minutes. Vérifier le site sur mobile et ordinateur après chaque mise à jour.
+## Réseaux sociaux
+Facebook, Instagram, TikTok et LinkedIn sont préparés dans la page avec liens vers les plateformes de création/gestion. Les comptes MTZ GLOBAL CROWN ne sont pas créés ni connectés. Identifiant souhaité à vérifier : @mtzglobalcrown. Les profils et publications doivent être autorisés par le propriétaire.
 
-## Sécurité
-Ne jamais publier de RIB, numéro de carte, date d'expiration, CVV, code PIN, mot de passe ou code OTP dans le dépôt ou sur le site.
+## Coordonnées et sécurité
+- E-mail : tyssmanteza@gmail.com
+- WhatsApp : numéro temporaire dans `script.js` ; à confirmer avant publicité.
+- Ne jamais publier de RIB, numéro de carte, date d'expiration, CVV, code PIN, mot de passe ou code OTP.
+
+## Publication
+GitHub Pages publie depuis la branche principale. Après un commit, le déploiement peut prendre jusqu'à 10 minutes. Vérifier ensuite le site sur mobile et ordinateur.
