@@ -8,6 +8,14 @@ const emailAddress = 'tyssmanteza@gmail.com';
 function makeWhatsAppUrl(message) {
   return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
 }
+function makeOrderReference() {
+  const date = new Date();
+  const stamp = date.getFullYear().toString() +
+    String(date.getMonth() + 1).padStart(2, '0') +
+    String(date.getDate()).padStart(2, '0');
+  const suffix = Math.random().toString(36).slice(2, 7).toUpperCase();
+  return 'MTZ-' + stamp + '-' + suffix;
+}
 
 if (whatsappCta && /^\d{10,15}$/.test(WHATSAPP_NUMBER)) {
   whatsappCta.href = makeWhatsAppUrl('Bonjour MTZ GLOBAL CROWN, je souhaite obtenir des informations sur vos produits et services.');
@@ -33,6 +41,7 @@ document.querySelectorAll('.filter-button').forEach(function (button) {
     const filter = button.getAttribute('data-filter');
     document.querySelectorAll('.filter-button').forEach(function (item) {
       item.classList.toggle('active', item === button);
+      item.setAttribute('aria-pressed', item === button ? 'true' : 'false');
     });
     document.querySelectorAll('.product-card[data-category]').forEach(function (card) {
       card.hidden = filter !== 'all' && card.getAttribute('data-category') !== filter;
@@ -61,7 +70,7 @@ document.querySelectorAll('.copy-rib').forEach(function (button) {
       await navigator.clipboard.writeText(rib);
       button.textContent = 'RIB copié ✓';
     } catch (error) {
-      button.textContent = rib;
+      button.textContent = 'Copiez le numéro affiché';
     }
     window.setTimeout(function () { button.textContent = original; }, 2200);
   });
@@ -73,25 +82,41 @@ if (contactForm) {
     event.preventDefault();
     if (!contactForm.reportValidity()) return;
     const data = new FormData(contactForm);
-    const subject = encodeURIComponent('Commande / demande MTZ GLOBAL — ' + data.get('service'));
-    const body = encodeURIComponent(
-      'Nom : ' + data.get('name') +
-      '\nE-mail : ' + data.get('email') +
-      '\nProduit / service : ' + data.get('service') +
-      '\nPaiement souhaité : ' + data.get('payment') +
-      '\n\nMessage :\n' + data.get('message') +
-      '\n\nEnvoyé depuis le site MTZ GLOBAL CROWN.'
-    );
-    const mailto = 'mailto:' + emailAddress + '?subject=' + subject + '&body=' + body;
+    if (!data.get('consent')) return;
+
+    const reference = makeOrderReference();
+    const details = [
+      'Bonjour MTZ GLOBAL CROWN.',
+      'Référence de demande : ' + reference,
+      'Nom : ' + data.get('name'),
+      'E-mail : ' + data.get('email'),
+      'Produit / service : ' + data.get('service'),
+      'Paiement souhaité : ' + data.get('payment'),
+      'Message : ' + data.get('message'),
+      'Merci de me confirmer la disponibilité, le délai et les étapes de paiement.'
+    ].join('\n');
+
+    const mailSubject = encodeURIComponent('Demande ' + reference + ' — MTZ GLOBAL CROWN');
+    const mailBody = encodeURIComponent(details);
+    const mailto = 'mailto:' + emailAddress + '?subject=' + mailSubject + '&body=' + mailBody;
+    const fallback = document.getElementById('emailFallback');
     const note = document.getElementById('formNote');
-    if (note) note.textContent = 'Votre application e-mail va s’ouvrir. Votre commande ne sera confirmée qu’après réponse de MTZ GLOBAL et vérification du paiement.';
-    window.location.href = mailto;
-    if (whatsappCta) {
-      whatsappCta.href = makeWhatsAppUrl('Bonjour MTZ GLOBAL. Je suis ' + data.get('name') +
-        '. Produit / service : ' + data.get('service') +
-        '. Paiement souhaité : ' + data.get('payment') +
-        '. E-mail : ' + data.get('email') +
-        '. Message : ' + data.get('message'));
+
+    if (fallback) {
+      fallback.href = mailto;
+      fallback.hidden = false;
     }
+    if (note) {
+      note.textContent = 'Votre référence est ' + reference +
+        '. WhatsApp va s’ouvrir avec votre demande préremplie : appuyez sur Envoyer pour nous la transmettre. ' +
+        'Si WhatsApp ne fonctionne pas, utilisez le lien e-mail ci-dessous.';
+    }
+
+    if (whatsappCta) {
+      whatsappCta.href = makeWhatsAppUrl(details);
+    }
+    const whatsappUrl = makeWhatsAppUrl(details);
+    const opened = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    if (!opened) window.location.href = mailto;
   });
 }
