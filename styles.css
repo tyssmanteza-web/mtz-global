@@ -17,3 +17,47 @@
 .topbar{box-shadow:0 8px 30px #0002}.brand{letter-spacing:1.6px}.hero{background:radial-gradient(ellipse at 78% 38%,#b58b3d12,transparent 38%),linear-gradient(180deg,#0b0e15,#090b10)}.hero h1{max-width:720px}.hero-panel{background:linear-gradient(145deg,#1c2431 0%,#10141d 70%);border-color:#3b4658}.button{min-height:46px;letter-spacing:.1px}.primary{box-shadow:0 8px 24px #d6b46a20}.section{position:relative}.service,.product-card,.payment-methods article{box-shadow:0 12px 35px #0002;transition:transform .2s,border-color .2s,box-shadow .2s}.service:hover,.product-card:hover,.payment-methods article:hover{transform:translateY(-4px);border-color:#8b7041;box-shadow:0 18px 42px #0004}.product-card{min-height:410px}.product-card h3{line-height:1.25}.product-price{letter-spacing:-1px}.payment-section{background:linear-gradient(120deg,#10151e,#0b0e14)}.contact{background:linear-gradient(120deg,#141b27,#0e121a)}.contact form{padding:25px;border:1px solid #303949;border-radius:9px;background:#0c1018;box-shadow:0 20px 55px #0003}.social-grid a,.share-grid>a,.share-grid>button,.faq-list details{transition:border-color .2s,background .2s}.social-grid a:hover{border-color:var(--gold);background:#151a23}.closing{border-top:1px solid var(--line)}footer{background:#080a0f}
 .page-hero{padding:76px 9vw 62px;background:radial-gradient(ellipse at 80% 25%,#d6b46a12,transparent 40%),#0d1119;border-bottom:1px solid var(--line)}.page-hero h1{font:800 clamp(38px,5vw,60px)/1.08 Manrope;letter-spacing:-2px;max-width:850px;margin:15px 0}.page-hero p{max-width:700px;color:var(--muted);font-size:15px}.page-content{padding:60px 9vw 85px;max-width:1440px;margin:auto}.content-panel{border:1px solid var(--line);background:#11151e;border-radius:9px;padding:28px;margin:18px 0}.content-panel h2{font:800 25px Manrope;margin:0 0 12px}.content-panel p,.content-panel li{color:var(--muted);font-size:14px}.page-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.page-grid .content-panel{margin:0}.page-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.page-breadcrumb{font-size:11px;color:#929aaa;letter-spacing:1px}.page-breadcrumb a{color:var(--gold)}.simple-list{padding-left:20px}.simple-list li{margin:8px 0}.page-footer-note{color:#87909f;font-size:11px;margin-top:25px}
 @media(max-width:760px){.header-actions{gap:7px}.page-hero{padding:55px 7vw 45px}.page-content{padding:42px 7vw 65px}.page-grid{grid-template-columns:1fr}.content-panel{padding:21px}.product-card{min-height:0}}
+
+
+/* American-inspired corporate finish: crisp navy, electric blue and confident red accent */
+:root{--bg:#071426;--panel:#10233d;--gold:#5ca7ff;--gold2:#9bcaff;--text:#f7f9fc;--muted:#b3c1d2;--line:#263c58;--green:#65d6a5}
+body{background:#071426;color:#f7f9fc}
+.topbar{background:#071426f2;border-bottom-color:#263c58}
+.mark{background:#fff;color:#09213d;border-radius:4px;font-weight:900}
+.crown-word,.eyebrow,.num,.panel-label,.panel-foot,.offer-kicker,.product-price,.pay-mark,.text-link{color:#73b5ff}
+.nav-cta{background:#1769c2;color:#fff;border-color:#1769c2;border-radius:4px;font-weight:800}
+.nav-cta:hover,.primary{background:#1769c2;color:#fff;border-color:#1769c2}
+.primary:hover{background:#2d83e8;color:#fff}
+.ghost,.outline{border-color:#52708f;color:#eef5ff}
+.ghost:hover,.outline:hover{border-color:#73b5ff;color:#9bcaff}
+.hero{background:radial-gradient(ellipse at 80% 38%,#1769c222,transparent 42%),linear-gradient(180deg,#0a1a30,#071426)}
+.hero h1 em,.section h2 em{color:#73b5ff}
+.hero-panel{background:linear-gradient(145deg,#142b49,#0c1b30);border-color:#315071;border-radius:10px}
+.orbit{border-color:#5ca7ff66}
+.orbit-core{background:radial-gradient(circle at 35% 30%,#c4e1ff,#3989dc 60%,#12365c);color:#06172a}
+.trustline{background:#0b1b30;color:#b8c9dc;border-color:#263c58}
+.service,.product-card,.payment-methods article,.content-panel{background:linear-gradient(155deg,#10233d,#0b1b30);border-color:#29425f;border-radius:8px}
+.service:hover,.product-card:hover,.payment-methods article:hover{border-color:#5ca7ff}
+.product-card.product-featured{border-color:#5ca7ff;box-shadow:0 16px 48px #00152e88}
+.product-label{color:#a8d2ff}
+.payment-section{background:linear-gradient(120deg,#0c1d33,#071426)}
+.payment-warning{border-left-color:#e15a66;background:#251724;color:#ffdce0}
+.contact{background:linear-gradient(120deg,#10233d,#0a192c)}
+.contact form{background:#09182a;border-color:#2a4564}
+input,select,textarea{background:#071426;border-color:#304967}
+input:focus,select:focus,textarea:focus{border-color:#73b5ff}
+.consent-line input{accent-color:#5ca7ff}
+.social-section,.faq-section,.share-section,.crown-shop{background:#091a2e;border-color:#263c58}
+.social-grid a,.share-grid>a,.share-grid>button{background:#10233d;border-color:#304967}
+.social-grid b{color:#8bc2ff}
+.social-grid a:hover,.share-grid>a:hover,.share-grid>button:hover{border-color:#73b5ff;color:#b7d9ff}
+.filter-button{background:#10233d;border-color:#304967;color:#e6eef8}
+.filter-button.active,.filter-button:hover{background:#1769c2;border-color:#1769c2;color:#fff}
+.bank-reveal summary{color:#9bcaff}
+.rib-number{color:#b7d9ff}
+.page-hero{background:radial-gradient(ellipse at 80% 25%,#1769c222,transparent 42%),#0b1b30}
+.page-breadcrumb a{color:#8bc2ff}
+.page-footer-note,.micro{color:#9cacc0}
+.closing{background:radial-gradient(ellipse at center,#142b49,#071426 72%)}
+footer{background:#061122;border-color:#263c58}
+@media(max-width:760px){.topbar{background:#071426f8}.nav-cta{padding:8px 10px}}
