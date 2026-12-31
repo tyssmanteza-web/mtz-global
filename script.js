@@ -100,7 +100,7 @@ if (contactForm) {
       labels[5] + data.get('payment'),
       labels[6] + data.get('message'),
       labels[7]
-    ].join('\\n');
+    ].join('\n');
 
     const mailSubject = encodeURIComponent((lang === 'ar' ? 'طلب ' : lang === 'en' ? 'Enquiry ' : 'Demande ') + reference + ' — MTZ GLOBAL CROWN');
     const mailBody = encodeURIComponent(details);
