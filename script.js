@@ -116,8 +116,9 @@ if (contactForm) {
       whatsappCta.href = makeWhatsAppUrl(details);
     }
     const whatsappUrl = makeWhatsAppUrl(details);
-    const opened = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-    if (!opened) window.location.href = mailto;
+    const opened = window.open(whatsappUrl, '_blank');
+    if (opened) opened.opener = null;
+    else window.location.href = mailto;
   });
 }
 
