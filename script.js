@@ -120,3 +120,17 @@ if (contactForm) {
     if (!opened) window.location.href = mailto;
   });
 }
+
+document.querySelectorAll('.copy-site-link').forEach(function (button) {
+  button.addEventListener('click', async function () {
+    const value = button.getAttribute('data-copy');
+    const original = button.textContent;
+    try {
+      await navigator.clipboard.writeText(value);
+      button.textContent = 'Lien copié ✓';
+    } catch (error) {
+      button.textContent = value;
+    }
+    window.setTimeout(function () { button.textContent = original; }, 2500);
+  });
+});
