@@ -15,14 +15,14 @@ https://tyssmanteza-web.github.io/mtz-global/
 ## Configuration à valider
 - E-mail de contact : tyssmanteza@gmail.com.
 - WhatsApp : numéro temporaire configuré dans `script.js` ; le propriétaire doit confirmer qu'il est bien professionnel et joignable.
-- PayPal : aucun lien de paiement actif n'a été fourni. Ne pas fabriquer de lien à partir d'une adresse e-mail. Ajouter le lien officiel PayPal.Me ou checkout après validation du compte.
+- PayPal.Me : https://paypal.me/OtisMtz. Le lien a été ajouté au site ; le propriétaire doit effectuer un test avec un petit montant ou vérifier depuis son compte que le lien reçoit bien les paiements avant toute campagne.
 - Cash Plus / Damane Cash : instructions à transmettre au client en privé après confirmation. Aucun paiement automatique n'est connecté.
 - Cartes bancaires : nécessitent un compte marchand et une intégration officielle du prestataire choisi.
 
 ## Limites techniques actuelles
 Le formulaire ouvre le logiciel e-mail du visiteur : il ne stocke pas les demandes sur un serveur. Pour gérer des commandes, paiements, stocks, livraisons, remboursements et factures automatiquement, il faudra connecter un backend ou une plateforme e-commerce et configurer un compte marchand. Les catégories de produits présentées sont des demandes de sourcing, pas un stock réel.
 
-## Publication
+## Réseaux sociaux\nLes canaux prévus sont Facebook, Instagram, TikTok et LinkedIn. Les profils ne sont pas créés ni reliés automatiquement par le site. Connecter les comptes professionnels à un outil de gestion sociale, puis vérifier chaque publication et les droits d'administration. Ne pas publier de contenu ni lancer de publicité sans validation du propriétaire.\n\n## Publication
 GitHub Pages publie la branche principale. Après un commit, le déploiement peut prendre quelques minutes. Vérifier le site sur mobile et ordinateur après chaque mise à jour.
 
 ## Sécurité
