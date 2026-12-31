@@ -36,3 +36,10 @@ La publication sur ces plateformes nécessite la création/validation des compte
 
 ## Tableau de bord hebdomadaire
 Suivre : visiteurs, demandes entrantes, demandes qualifiées, devis envoyés, ventes conclues, panier moyen, marge brute, coût d'acquisition, commissions encaissées et délai de livraison.
+
+
+## Mise à jour de marque — MTZ GLOBAL CROWN
+Le site affiche désormais la marque MTZ GLOBAL CROWN et une section boutique avec un audit digital à 49 € sur commande. Le Kit Commercial Express (29 €) et le Calendrier Social 30 jours (19 €) restent en préparation : aucun paiement ne doit être encaissé avant la création et la vérification des fichiers finaux.
+
+## Réseaux sociaux
+Les pages Facebook, Instagram, TikTok et LinkedIn ne sont pas créées ou connectées par le site. Le kit de lancement `RESEAUX-SOCIAUX-CROWN.md` fournit bios, textes de lancement et checklist. Identifiant suggéré : @mtzglobalcrown, disponibilité à vérifier.
