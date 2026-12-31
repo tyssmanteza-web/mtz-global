@@ -90,6 +90,20 @@
     <p class="payment-warning">Les comptes de paiement utilisés actuellement sont personnels et ne constituent pas des comptes marchands MTZ GLOBAL. Les instructions sont communiquées individuellement après validation de la commande. Ne communiquez jamais votre code PIN, mot de passe, CVV ou code SMS. Les paiements ne sont pas confirmés automatiquement par ce site.</p>
   </section>
 
+  <section class="section" id="espace-client">
+    <div class="section-head"><div><p class="eyebrow">ESPACE CLIENT</p><h2>Votre compte MTZ GLOBAL CROWN.</h2></div><p class="section-intro">Créez votre compte ou connectez-vous pour préparer le suivi de vos commandes. L’activation nécessite encore la clé publique Supabase du projet.</p></div>
+    <div class="content-panel" style="max-width:760px">
+      <p id="supabaseStatus" role="status">Connexion Supabase préparée — activation en attente de la clé publique du projet.</p>
+      <form id="supabaseAuthForm" class="order-form">
+        <label>Adresse e-mail<input type="email" id="authEmail" autocomplete="email" required placeholder="vous@exemple.com"></label>
+        <label>Mot de passe<input type="password" id="authPassword" autocomplete="current-password" minlength="8" required placeholder="8 caractères minimum"></label>
+        <div class="page-cta"><button class="button primary" type="submit" data-auth-action="signin">Se connecter</button><button class="button outline" type="button" data-auth-action="signup">Créer mon compte</button><button class="button outline" type="button" data-auth-action="reset">Mot de passe oublié</button></div>
+      </form>
+      <button class="button outline" id="authSignOut" type="button" hidden>Se déconnecter</button>
+      <p class="micro">La création de compte et la connexion seront activées après ajout de la clé publique « anon » / « publishable » dans supabase-config.js. Ne placez jamais une clé service_role dans le site.</p>
+    </div>
+  </section>
+
   <section class="contact" id="contact">
     <div class="contact-copy"><p class="eyebrow">COMMANDE & CONTACT</p><h2>Finalisons votre commande.</h2><p>Indiquez le produit ou le service souhaité. Nous vous répondrons avec les étapes, les coordonnées de paiement et le délai de livraison confirmé.</p><div class="contact-details"><a class="email" href="mailto:tyssmanteza@gmail.com">tyssmanteza@gmail.com</a><span>E-mail de la page Facebook : <a href="mailto:mtzglobalcrown@yahoo.com">mtzglobalcrown@yahoo.com</a></span><span>Marrakech · Maroc · International</span></div><a id="whatsappCta" class="button whatsapp-button" href="#" target="_blank" rel="noopener" hidden>Discuter sur WhatsApp ↗</a></div>
     <form id="contactForm">
@@ -143,4 +157,5 @@
 </main>
 <footer><a class="brand" href="#accueil"><span class="mark">MTZ</span><span>GLOBAL</span></a><span>© <span id="year"></span> MTZ GLOBAL. Tous droits réservés.</span><div><a href="about.html">À propos</a><a href="services.html">Services</a><a href="boutique.html">Boutique</a><a href="contact.html">Contact</a><a href="#faq">FAQ</a></div></footer>
 <script src="script.js" defer></script>
+<script type="module" src="supabase-auth.js"></script>
 </body></html>
