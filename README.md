@@ -1,30 +1,29 @@
-# MTZ GLOBAL — kit de lancement mis à jour
+# MTZ GLOBAL — site commercial
 
-## Contenu
-- `index.html` : site vitrine français, responsive, avec contact e-mail et bouton WhatsApp temporaire configuré avec le numéro marocain de contact fourni par le propriétaire ; à remplacer lorsqu’un numéro professionnel dédié sera prêt.
-- `styles.css` : design.
-- `script.js` : formulaire e-mail et configuration du bouton WhatsApp.
-- `GESTION-MTZ.md` : procédure de gestion, offres et plan de lancement.
-- `PAGE-RESEAUX-SOCIAUX.md` : bio et publications prêtes pour Facebook/Instagram, plus étapes de création.
-- `SUIVI-CLIENTS.csv` : modèle de suivi des prospects.
+Site statique français, responsive, hébergé avec GitHub Pages.
 
-## Activer WhatsApp sur le site
-Le bouton WhatsApp utilise actuellement le numéro marocain temporaire fourni par le propriétaire. Pour le remplacer plus tard, modifier `WHATSAPP_NUMBER` dans `script.js` (chiffres uniquement, sans `+`, espaces ni tirets). Le formulaire e-mail ouvre une demande préremplie vers `tyssmanteza@gmail.com`.
+## Site en ligne
+https://tyssmanteza-web.github.io/mtz-global/
 
-## Prévisualiser
-Ouvrir `index.html` dans Chrome, Firefox ou Edge.
+## Fichiers
+- `index.html` : contenu, sections commerciales, formulaire et métadonnées SEO.
+- `styles.css` : identité visuelle responsive.
+- `script.js` : formulaire e-mail et liens WhatsApp.
+- `PLAN-COMMERCIAL.md` : plan de développement, canaux et objectifs.
+- `robots.txt` et `sitemap.xml` : bases d'indexation.
 
-## Mise en ligne
-Le site n'est pas encore publié. Pour le publier, créer un compte chez un hébergeur statique (par exemple Netlify, GitHub Pages ou Cloudflare Pages), puis importer le dossier `mtz_global`. Choisir un domaine après vérification de sa disponibilité. Aucun mot de passe ni moyen de paiement n'est inclus.
+## Configuration à valider
+- E-mail de contact : tyssmanteza@gmail.com.
+- WhatsApp : numéro temporaire configuré dans `script.js` ; le propriétaire doit confirmer qu'il est bien professionnel et joignable.
+- PayPal : aucun lien de paiement actif n'a été fourni. Ne pas fabriquer de lien à partir d'une adresse e-mail. Ajouter le lien officiel PayPal.Me ou checkout après validation du compte.
+- Cash Plus / Damane Cash : instructions à transmettre au client en privé après confirmation. Aucun paiement automatique n'est connecté.
+- Cartes bancaires : nécessitent un compte marchand et une intégration officielle du prestataire choisi.
 
-## État des fonctions
-- Site vitrine : prêt pour prévisualisation et déploiement.
-- WhatsApp : lien temporaire configuré ; remplacer le numéro après acquisition et vérification du numéro professionnel.
-- Facebook/Instagram : textes et procédure préparés ; les pages ne sont pas créées automatiquement.
-- Paiements : Cash Plus Payment et Damane Pay Pro ne sont pas activés. Cash Plus Payment demande un contrat marchand et une intégration API ; Damane Pay Pro nécessite l'ouverture d'un compte professionnel en agence. Aucun numéro de carte, date d'expiration ou code de sécurité n'est stocké dans ce kit.
+## Limites techniques actuelles
+Le formulaire ouvre le logiciel e-mail du visiteur : il ne stocke pas les demandes sur un serveur. Pour gérer des commandes, paiements, stocks, livraisons, remboursements et factures automatiquement, il faudra connecter un backend ou une plateforme e-commerce et configurer un compte marchand. Les catégories de produits présentées sont des demandes de sourcing, pas un stock réel.
 
+## Publication
+GitHub Pages publie la branche principale. Après un commit, le déploiement peut prendre quelques minutes. Vérifier le site sur mobile et ordinateur après chaque mise à jour.
 
-## Moyens de paiement
-- Maroc : Cash Plus et Damane Cash, instructions communiquées au client en privé après confirmation de la prestation.
-- International : PayPal, contact via tyssmanteza@gmail.com. Il ne s'agit pas encore d'un lien PayPal.Me ni d'un paiement en ligne automatisé.
-- Ne jamais publier de RIB, numéro de carte, date d'expiration, CVV, code PIN ou code OTP dans le site.
+## Sécurité
+Ne jamais publier de RIB, numéro de carte, date d'expiration, CVV, code PIN, mot de passe ou code OTP dans le dépôt ou sur le site.
