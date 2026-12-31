@@ -13,6 +13,7 @@ https://tyssmanteza-web.github.io/mtz-global/
 - `PLAN-COMMERCIAL.md` : stratégie et objectifs.
 - `RESEAUX-SOCIAUX-CROWN.md` : bios, publications de lancement et checklist.
 - `OFFRES-CROWN.md` : tarifs de départ et conditions.
+- La page présente neuf offres numériques à préparer sur commande ; les fichiers ne sont pas encore disponibles en téléchargement instantané.
 
 ## Offres affichées
 - Audit express de présence digitale : 49 € sur commande, rapport personnalisé livré manuellement par e-mail après confirmation.
@@ -26,10 +27,11 @@ https://tyssmanteza-web.github.io/mtz-global/
 - Pas de panier, de commande automatisée, de webhook, de stockage de commandes ni de livraison instantanée.
 
 ## Réseaux sociaux
-Facebook, Instagram, TikTok et LinkedIn sont préparés dans la page avec liens vers les plateformes de création/gestion. Les comptes MTZ GLOBAL CROWN ne sont pas créés ni connectés. Identifiant souhaité à vérifier : @mtzglobalcrown. Les profils et publications doivent être autorisés par le propriétaire.
+Facebook, Instagram, TikTok, LinkedIn, Reddit, Pinterest, X, WhatsApp et Telegram disposent de liens d'accès ou de partage. Les boutons de partage ouvrent les outils des plateformes ; ils ne publient pas automatiquement. Les comptes MTZ GLOBAL CROWN ne sont pas créés ni connectés. Identifiant souhaité à vérifier : @mtzglobalcrown. Les profils et publications doivent être autorisés par le propriétaire.
 
 ## Coordonnées et sécurité
-- E-mail : tyssmanteza@gmail.com
+- E-mail de contact : tyssmanteza@gmail.com
+- E-mail communiqué pour la page Facebook : mtzglobalcrown@yahoo.com
 - WhatsApp : numéro temporaire dans `script.js` ; à confirmer avant publicité.
 - Ne jamais publier de RIB, numéro de carte, date d'expiration, CVV, code PIN, mot de passe ou code OTP.
 
