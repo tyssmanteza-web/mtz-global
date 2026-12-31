@@ -13,8 +13,8 @@ Exemple purement illustratif pour construire un objectif annuel :
 - 160 ventes de ressources numériques à 50 € = 8 000 €
 Total théorique : 30 000 € de chiffre d'affaires brut. Les prix, volumes et commissions sont des hypothèses de travail, pas des tarifs ou ventes existantes. Les commissions immobilières doivent être contractuelles et conformes aux règles locales.
 
-## Priorités de lancement
-1. Finaliser identité, coordonnées professionnelles, e-mail et WhatsApp.
+## Objectif mensuel de 30 000 €\n30 000 € par mois représente 360 000 € de chiffre d'affaires annuel. C'est une cible très ambitieuse qui demande une équipe, une offre répétable, des partenaires fiables, des budgets d'acquisition et une capacité réelle de livraison. Exemple arithmétique de portefeuille mensuel, sans garantie : 12 contrats web à 1 000 € (12 000 €), 20 contrats récurrents marketing à 500 € (10 000 €), 8 missions de prospection/partenariat à 500 € (4 000 €) et 80 ventes numériques à 50 € (4 000 €). Total : 30 000 € brut avant frais, commissions, impôts, remboursements et coûts de production. Ce modèle doit être validé par la demande réelle ; il ne faut pas acheter de publicité ni promettre de résultats avant d'avoir testé les offres.\n\n## Priorités de lancement
+1. Finaliser identité, coordonnées professionnelles, e-mail et WhatsApp. Le lien PayPal.Me communiqué est https://paypal.me/OtisMtz ; le tester avant diffusion.
 2. Définir 3 offres réelles avec livrables, prix, délais, conditions, exemples et capacité de production.
 3. Obtenir un lien PayPal officiel ou choisir un prestataire de paiement disponible au Maroc ; ouvrir les comptes marchands requis pour Cash Plus / autres moyens locaux.
 4. Mettre en place devis, facture, conditions générales, politique de confidentialité, politique de remboursement et mentions légales adaptées à l'activité et aux pays servis.
