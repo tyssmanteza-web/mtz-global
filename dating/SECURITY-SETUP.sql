@@ -47,7 +47,8 @@ stable
 security definer
 set search_path = public
 as $$
-  select exists (
+  select auth.uid() in (user_a, user_b)
+  and exists (
     select 1 from public.dating_likes l1
     where l1.from_user = user_a and l1.to_user = user_b
   )
