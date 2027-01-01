@@ -6,23 +6,28 @@
 3. Choisir « Sur l'écran d'accueil » puis « Ajouter ».
 4. L'icône Crown Dating apparaît sur l'écran d'accueil. C'est une application web installable (PWA), pas encore une application publiée sur App Store ou Google Play.
 
-## Prix indicatifs
-- Gratuit : profil et découverte limitée.
-- Premium : £4.99/mois.
-- VIP : £9.99/mois.
-Ces tarifs sont proposés à titre indicatif. Aucun paiement n'est actif.
+## Liens d'activation
+- Projet Supabase : https://supabase.com/dashboard/project/drhainfzqolokaphbpkf
+- Éditeur SQL : https://supabase.com/dashboard/project/drhainfzqolokaphbpkf/sql/new
+- URL Configuration : https://supabase.com/dashboard/project/drhainfzqolokaphbpkf/auth/url-configuration
+- Guide étape par étape : [ACTIVATION-GUIDE.md](ACTIVATION-GUIDE.md)
 
-## Configuration technique restante
-1. Dans Supabase, ouvrir Project Settings > API.
-2. Copier uniquement la clé publique anon/publishable.
-3. Remplacer COLLER_ICI_LA_CLE_PUBLISHABLE_OU_ANON dans le fichier racine supabase-config.js. Ne jamais utiliser service_role.
-4. Exécuter dating/schema.sql dans Supabase SQL Editor.
-5. Exécuter `dating/SECURITY-SETUP.sql` après le schéma initial. Tester les règles de match réciproque, messages, signalements et blocage dans un projet de test.
-6. Compléter l'interface de découverte, likes, matchs, messagerie, modération, âge et suppression de compte avant ouverture.
-7. Brancher un prestataire de paiement autorisé avec validation côté serveur et webhooks.
-8. Publier les mentions légales, conditions et politique de confidentialité adaptées aux pays desservis.
+## Configuration actuelle
+La clé publique publishable Supabase est déjà enregistrée dans le fichier racine `supabase-config.js`. Ne jamais y mettre une clé secrète `sb_secret` ou `service_role`. Toute clé secrète partagée doit être révoquée et remplacée.
 
-Voir aussi `LANCEMENT-CHECKLIST.md` à la racine du dépôt pour la liste complète des actions à faire par le propriétaire.
+## Étapes restantes
+1. Dans Supabase Authentication > URL Configuration, ajouter les URL du site et de Dating indiquées dans le guide.
+2. Exécuter `dating/schema.sql` une seule fois dans SQL Editor.
+3. Exécuter `dating/SECURITY-SETUP.sql` ensuite, puis contrôler les résultats.
+4. Tester inscription, confirmation e-mail, connexion et déconnexion avec un compte de test.
+5. Développer et tester l'interface de découverte, likes, matchs, messagerie, blocage et signalement avant lancement public.
+6. Mettre en place une vraie vérification d'âge, une modération, les documents légaux et les procédures de suppression des données.
 
 ## État réel
-La vitrine légère, le design mobile, la base PWA et l'interface de compte sont préparés. L'authentification attend la clé publique Supabase. Les matchs, la messagerie et les paiements ne sont pas encore prêts pour la production.
+La page vitrine, la navigation, la base PWA, la clé publique client et l'interface de compte sont préparées. L'authentification ne sera réellement validée qu'après configuration des URL, exécution du SQL et tests. Les matchs, la messagerie et les paiements ne sont pas encore prêts pour la production.
+
+## Prix indicatifs
+- Gratuit : £0
+- Premium : £4.99/mois
+- VIP : £9.99/mois
+Aucun paiement d'abonnement n'est actif.
