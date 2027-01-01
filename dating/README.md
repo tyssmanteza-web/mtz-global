@@ -17,9 +17,12 @@ Ces tarifs sont proposés à titre indicatif. Aucun paiement n'est actif.
 2. Copier uniquement la clé publique anon/publishable.
 3. Remplacer COLLER_ICI_LA_CLE_PUBLISHABLE_OU_ANON dans le fichier racine supabase-config.js. Ne jamais utiliser service_role.
 4. Exécuter dating/schema.sql dans Supabase SQL Editor.
-5. Compléter et auditer les règles de match, messages, signalements, blocage, modération, âge, suppression de compte et paiement serveur avant ouverture.
-6. Brancher un prestataire de paiement autorisé avec validation côté serveur et webhooks.
-7. Publier les mentions légales, conditions et politique de confidentialité adaptées aux pays desservis.
+5. Exécuter `dating/SECURITY-SETUP.sql` après le schéma initial. Tester les règles de match réciproque, messages, signalements et blocage dans un projet de test.
+6. Compléter l'interface de découverte, likes, matchs, messagerie, modération, âge et suppression de compte avant ouverture.
+7. Brancher un prestataire de paiement autorisé avec validation côté serveur et webhooks.
+8. Publier les mentions légales, conditions et politique de confidentialité adaptées aux pays desservis.
+
+Voir aussi `LANCEMENT-CHECKLIST.md` à la racine du dépôt pour la liste complète des actions à faire par le propriétaire.
 
 ## État réel
 La vitrine légère, le design mobile, la base PWA et l'interface de compte sont préparés. L'authentification attend la clé publique Supabase. Les matchs, la messagerie et les paiements ne sont pas encore prêts pour la production.
