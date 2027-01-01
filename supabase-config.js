@@ -1,5 +1,5 @@
 // Configuration publique du client Supabase.
-// Remplacez uniquement la valeur ci-dessous par la clé publishable / anon
-// affichée dans Supabase > Project Settings > API. Ne mettez jamais service_role ici.
+// Cette clé publishable est conçue pour être utilisée dans le navigateur.
+// Ne jamais ajouter de clé secret/service_role dans ce fichier ou dans GitHub.
 export const SUPABASE_URL = 'https://drhainfzqolokaphbpkf.supabase.co';
-export const SUPABASE_ANON_KEY = 'COLLER_ICI_LA_CLE_PUBLISHABLE_OU_ANON';
+export const SUPABASE_ANON_KEY = 'sb_publishable_gF9RsT0Wh_TALasKjT_ueA_jtXbv1xL';
