@@ -1,0 +1,13 @@
+MTZ GLOBAL CROWN DATING — OUVRIR SUR IPHONE
+
+1. Ouvre Safari.
+2. Colle ce lien : https://tyssmanteza-web.github.io/mtz-global/dating/
+3. En bas de Safari, touche Partager (carré avec flèche vers le haut).
+4. Fais défiler et choisis « Sur l’écran d’accueil ».
+5. Touche « Ajouter ». L’icône apparaît sur ton écran.
+
+Si le site ne s’ouvre pas immédiatement, attends quelques minutes après la mise à jour GitHub Pages, puis recharge Safari.
+
+IMPORTANT : c’est une application web installable (PWA), pas encore une application App Store ou Google Play. Les comptes attendent encore la clé publique Supabase. Les matchs, messages et paiements doivent être sécurisés et activés avant le lancement public.
+
+Tu n’as pas besoin de télécharger tout le dépôt GitHub pour ouvrir le site : utilise simplement le lien ci-dessus.
