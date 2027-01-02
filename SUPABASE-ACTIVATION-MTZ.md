@@ -1,32 +1,40 @@
-# MTZ GLOBAL CROWN — activation Supabase
+# MTZ GLOBAL CROWN / ChatDating — activation Supabase
 
 ## Projet
-- URL du projet : https://drhainfzqolokaphbpkf.supabase.co
+- URL Supabase : https://drhainfzqolokaphbpkf.supabase.co
+- Tableau de bord : https://supabase.com/dashboard/project/drhainfzqolokaphbpkf
 - Site : https://tyssmanteza-web.github.io/mtz-global/
-- Dépôt GitHub : tyssmanteza-web/mtz-global
+- ChatDating : https://tyssmanteza-web.github.io/mtz-global/dating/
 
-## Ce qui a été ajouté
-- Section « Espace client » sur la page d'accueil.
-- Interface de création de compte, connexion et demande de réinitialisation.
-- Client Supabase JS v2 chargé depuis esm.sh.
-- Configuration publique séparée dans supabase-config.js.
+## Configuration constatée dans GitHub
+- Le fichier racine `supabase-config.js` contient déjà une URL de projet et une clé publique publishable.
+- Cette clé publique peut être utilisée dans le navigateur, mais elle ne suffit pas à sécuriser les tables : les politiques RLS sont obligatoires.
+- Une clé secrète Supabase a été partagée dans une conversation. Révoquez-la immédiatement dans Supabase et créez-en une nouvelle. Ne l'insérez jamais dans GitHub, JavaScript navigateur ou un formulaire.
 
-## Étape indispensable à faire par le propriétaire
-1. Dans Supabase, ouvrir Project Settings > API Keys (ou Data API selon l'interface).
-2. Copier uniquement la clé publique « publishable » ou la clé « anon » legacy.
-3. Dans GitHub, ouvrir supabase-config.js et remplacer COLLER_ICI_LA_CLE_PUBLISHABLE_OU_ANON par cette clé.
-4. Dans Supabase > Authentication > URL Configuration, définir Site URL sur https://tyssmanteza-web.github.io/mtz-global/ et ajouter cette même URL dans Redirect URLs.
-5. Dans Authentication > Providers, vérifier que Email est activé. Garder la confirmation d'e-mail activée pour la sécurité.
-6. Attendre le déploiement GitHub Pages puis tester inscription, confirmation e-mail, connexion et réinitialisation.
+## Étapes à faire dans Supabase
+1. Ouvrir Authentication > URL Configuration.
+2. Définir Site URL : `https://tyssmanteza-web.github.io/mtz-global/`.
+3. Ajouter comme Redirect URLs :
+   - `https://tyssmanteza-web.github.io/mtz-global/**`
+   - `https://tyssmanteza-web.github.io/mtz-global/dating/**`
+4. Dans SQL Editor, exécuter une seule fois `dating/schema.sql`.
+5. Exécuter ensuite `dating/SECURITY-SETUP.sql`.
+6. Vérifier que RLS est activé sur toutes les tables et que les politiques empêchent un utilisateur de lire ou modifier les profils privés d'autres utilisateurs.
+7. Tester inscription, confirmation e-mail, connexion, déconnexion et sauvegarde de profil avec des comptes de test.
 
-Ne jamais publier la clé service_role, un mot de passe de base de données ou un secret API dans GitHub ou dans le navigateur. La clé publishable/anon est conçue pour le navigateur, mais elle doit être protégée par des politiques RLS sur toutes les tables.
+## État fonctionnel constaté dans le dépôt
+- Page vitrine et navigation multilingue.
+- Lien ChatDating présent dans les menus français, anglais et arabe.
+- Page Dating et interface de compte préparées.
+- Le client Supabase est référencé dans `supabase-config.js` et les scripts d'authentification.
+- La page Marrakech reçoit des demandes par WhatsApp, sans réservation ou paiement automatique.
 
-## Ce qui n'est PAS encore activé
-- La clé publique n'a pas été fournie au fichier de configuration : les boutons restent volontairement désactivés.
-- Aucune table de commandes ni politique RLS n'est encore installée.
-- Aucun tableau de bord client / historique / téléchargement n'est opérationnel.
-- Aucun paiement PayPal automatisé ni webhook de confirmation n'est configuré.
-- Cash Plus et Damane Cash ne sont pas reliés en mode marchand.
-- Les produits restent préparés sur commande ; les fichiers finaux doivent être produits et contrôlés avant vente.
+## Ce qui reste à développer / valider avant ouverture publique
+- Exécuter les deux scripts SQL et tester réellement Supabase.
+- Vérifier la récupération de compte et les URL de confirmation.
+- Développer et tester découverte de profils, likes, matchs et messagerie.
+- Mettre en place modération, blocage, signalement, procédure de suppression des données et vérification d'âge adaptée.
+- Publier les mentions légales, politique de confidentialité et conditions d'utilisation.
+- Configurer un système de paiement fiable avant de vendre Premium/VIP. Les tarifs visibles sont indicatifs et aucun abonnement n'est actif.
 
-L'intégration GitHub CONNECTED dans Supabase signifie que l'accès GitHub est autorisé. Cela ne prouve pas à lui seul qu'un dépôt précis est synchronisé à ce projet, ni que l'authentification et les paiements sont déjà actifs.
+Ne pas annoncer ChatDating comme une application de rencontre entièrement opérationnelle tant que ces contrôles et fonctions ne sont pas terminés.
