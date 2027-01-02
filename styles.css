@@ -88,3 +88,13 @@ footer{background:#061122;border-color:#263c58}
 .dating-nav-link{display:inline-flex;align-items:center;gap:7px!important;white-space:nowrap}
 .dating-link-logo{width:24px;height:24px;object-fit:contain;display:inline-block;vertical-align:middle;flex:0 0 auto}
 .dating-button-logo{width:25px;height:25px;margin-right:2px}
+
+/* Free Bible reading section */
+.bible-section{padding-top:54px;padding-bottom:54px;background:#091a2e;border-block:1px solid #263c58}
+.bible-card{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:30px;padding:34px;border:1px solid #355477;border-radius:12px;background:linear-gradient(125deg,#102b49,#0b1b30 72%)}
+.bible-emblem{width:86px;height:86px;flex:0 0 86px;display:grid;place-items:center;border:1px solid #83bfff;border-radius:50%;color:#b7d9ff;font-size:48px;background:#1769c222}
+.bible-copy h2{font:800 clamp(27px,3.5vw,40px)/1.15 Manrope;letter-spacing:-1.2px;margin:10px 0 12px}
+.bible-copy>p:not(.eyebrow){max-width:760px;color:#c1cede;font-size:13px}
+.bible-actions{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 10px}
+.bible-note{font-size:10px!important;color:#9cacc0!important}
+@media(max-width:600px){.bible-card{align-items:flex-start;flex-direction:column;padding:24px}.bible-emblem{width:64px;height:64px;flex-basis:64px;font-size:36px}.bible-actions{width:100%}.bible-actions .button{width:100%}}
