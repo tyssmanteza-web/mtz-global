@@ -83,3 +83,8 @@ footer{background:#061122;border-color:#263c58}
 .order-form input,.order-form select,.order-form textarea{font:14px Arial,sans-serif}
 .language-switch{white-space:nowrap}
 @media(max-width:760px){[dir="rtl"] .topbar{direction:rtl}.header-actions{flex-wrap:wrap}}
+
+/* Crown Dating official couple logo beside the home-page links */
+.dating-nav-link{display:inline-flex;align-items:center;gap:7px!important;white-space:nowrap}
+.dating-link-logo{width:24px;height:24px;object-fit:contain;display:inline-block;vertical-align:middle;flex:0 0 auto}
+.dating-button-logo{width:25px;height:25px;margin-right:2px}
